@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game of Cinema</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+
+</head>
+
+<body>
+    <header class="site-header">
+        <svg width="500" height="120" viewBox="0 0 500 120" class="logo-svg">
+            <defs>
+                <path id="curvePath" d="M 10,80 Q 250,30 490,80" fill="none" />
+            </defs>
+            <text class="curved-text">
+                <textPath href="#curvePath" startOffset="50%" text-anchor="middle">
+                    Game of Cinema
+                </textPath>
+            </text>
+        </svg>
+        <div class="header-buttons">
+            <label class="theme-switch">
+                <input type="checkbox" id="theme-toggle">
+                <span class="slider"></span>
+            </label>
+            <button class="login-button" id="login-button">Entrar</button>
+        </div>
+    </header>
+
+    <main>
+        <header>
+            <h1>Quem está assistindo… de que lado você está?</h1>
+        </header>
+
+        <section aria-label="Perfis disponíveis" class="profiles">
+            <ul>
+                <li>
+                    <ol>
+                        <li>
+                            <a href="catalogo/catalogo.html" class="profile" data-name="Lannister" data-img="assets/Perfil-7.jpg">
+                                <figure>
+                                    <img src="assets/Perfil-7.jpg" alt="Avatar do Perfil 1">
+                                    <figcaption>Lannister</figcaption>
+                                </figure>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="catalogo/catalogo.html" class="profile" data-name="Stark" data-img="assets/Perfil-2.jpg">
+                                <figure>
+                                    <img src="assets/Perfil-2.jpg" alt="Avatar do Perfil 2">
+                                    <figcaption>Stark</figcaption>
+                                </figure>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="catalogo/catalogo.html" class="profile" data-name="Targaryen" data-img="assets/Perfil-3.jpg">
+                                <figure>
+                                    <img src="assets/Perfil-3.jpg" alt="Avatar do Perfil 3">
+                                    <figcaption>Targaryen</figcaption>
+                                </figure>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="catalogo/catalogo.html" class="profile" data-name="Rei da Noite" data-img="assets/Perfil-8.jpg">
+                                <figure>
+                                    <img src="assets/Perfil-8.jpg" alt="Avatar do Perfil 4">
+                                    <figcaption>Rei da Noite</figcaption>
+                                </figure>
+                            </a>
+                        </li>
+                    </ol>
+                </li>
+            </ul>
+        </section>
+    </main>
+</body>
+
+</html>
